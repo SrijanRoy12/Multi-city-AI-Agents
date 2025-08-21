@@ -34,7 +34,7 @@ This project implements a **modular, production-grade multi-agent AI system** us
 
 ## Repository
 
-**GitHub:** [https://github.com/ariktheone/multi-agent-ai-system.git](https://github.com/ariktheone/multi-agent-ai-system.git)
+**GitHub:** https://github.com/SrijanRoy12/Multi-city-AI-Agents
 
 ---
 
